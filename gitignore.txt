@@ -1,0 +1,79 @@
+# ==========================================
+# Pipeline Intermediate & Output Files
+# ==========================================
+# Ignore numbered PDB workflow intermediates (keep any sample/reference PDBs in Examples/)
+[0-9].pdb
+[0-9][0-9].pdb
+!Examples/*.pdb
+
+# Gaussian inputs, logs, and massive checkpoint files
+input.gjf
+output.gjf
+*.gjf
+*.com
+*.chk
+*.fchk
+*.rwf
+*.int
+*.d2e
+*.skr
+Gau-*
+
+# ==========================================
+# Amber MM/MD Simulation Outputs
+# ==========================================
+*.nc
+*.mdcrd
+*.crd
+*.rst
+*.rst7
+*.inpcrd
+*.prmtop
+*.top
+*.mdout
+*.mdinfo
+*.mden
+*.mdvel
+mdinfo
+restrt
+
+# ==========================================
+# Python Artifacts & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ==========================================
+# LaTeX Build Artifacts (for documentation)
+# ==========================================
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fff
+*.ttt
+
+# ==========================================
+# OS, Editor & Temporary Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
