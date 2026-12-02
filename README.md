@@ -30,6 +30,44 @@ The workflow alternates manually between **MM/MD simulations (e.g., Amber)**, **
   │                                                      (I.py ─> VII.py)     │
   └────────────────────────────────────>──────────────────────────────────────┘
 ```
+---
+
+## Repository Structure
+
+```text
+.
+├── Examples/
+│   ├── cycle_1/          # Cycle 1 reference PDB/Gaussian structures + filename mapping (.txt)
+│   └── cycle_2/          # Cycle 2 reference PDB/Gaussian structures + filename mapping (.txt)
+├── Dbake/                # Workflow shell wrappers & Python coordinate-processing modules
+│   ├── rc.sh             
+│   ├── db.sh             
+│   ├── 1.py              
+│   ├── 2.py              
+│   ├── 3.py              
+│   ├── 4.py              
+│   ├── 5.py             
+│   ├── I.py              
+│   ├── II.py              
+│   ├── III.py            
+│   ├── IV.py             
+│   ├── V.py              
+│   ├── VI.py             
+│   └── VII.py            
+├── .gitignore            # Excludes working-directory intermediates while preserving Examples/
+└── README.md             # Project documentation
+```
+
+---
+
+## `Examples/` Directory
+
+The **`Examples/`** directory contains multi-cycle validation data organized into two consecutive refinement steps:
+
+* **`Examples/cycle_1/`** — Reference input, intermediate, and output structures for the first MM/MD → QM → MM/MD cycle, accompanied by a **filename mapping `Notes-on-how-to-map-file-names_1.txt` file** showing how each descriptively named file corresponds to the pipeline's numbered filenames (`1.pdb`–`10.pdb`, `input.gjf`, `output.gjf`).
+* **`Examples/cycle_2/`** — Reference structures for the second consecutive refinement cycle (starting from the updated coordinates produced at the end of Cycle 1), together with its own **filename mapping `Notes-on-how-to-map-file-names_2.txt` file**.
+* **How to Use:** Consult the `.txt` mapping file inside `cycle_1/` or `cycle_2/` to identify which PDB corresponds to `1.pdb` (for testing `rc.sh`) or `1.pdb`–`5.pdb` and `output.gjf` (for testing `db.sh`), and copy them into your working directory under those expected script filenames.
+* **Git Tracking:** The repository `.gitignore` ignores temporary run outputs (`[0-9].pdb`, `10.pdb`, `*.gjf`) in your working directory while preserving `Examples/cycle_1/`, `Examples/cycle_2/`, and all contained `.pdb`, `.gjf`, and `.txt` files.
 
 ---
 ## Prerequisites & Dependencies
@@ -50,7 +88,7 @@ pip install numpy pandas
 
 Make both master scripts executable:
 ```bash
-chmod +x rc.sh db.sh
+chmod +x Dbake/rc.sh Dbake/db.sh
 ```
 
 ---
@@ -140,3 +178,4 @@ Parses geometries from `input.gjf` and `output.gjf`, processes coordinate update
 * **Do Not Delete Intermediate `.pdb` Files Between Stages:** `db.sh` relies directly on `1.pdb` through `5.pdb` generated during `rc.sh` to map coordinates back out layer by layer.
 * **Customizing `II.py` Flags:** In `db.sh`, the arguments `-0 <val> -1 <val> -2 <val> -3 <val>` are the atom numbers as in the `input.gjf`. Update these values whenever you change molecular systems.
 * **Error Checking:** Because the master Bash scripts run commands sequentially without `set -e` by default, verify that each intermediate file (`2.pdb`–`5.pdb`, `new.txt.DBed`, `6.pdb`–`10.pdb`) is non-empty if `input.gjf` or `10.pdb` looks unexpected.
+* **Keep `Examples/` and `Dbake/` Clean:** Run production calculations inside a dedicated working directory (such as `work/`) so `Examples/` and `Dbake/` remain unmodified.
