@@ -1,0 +1,17 @@
+gfp_ed2.pdb: The intial PDB file that was first optimized using Amber. It is located in the main Examples folder.
+
+For the PDB files in the cylce_1 folder, use the following renaming scheme:
+
+Name of the file in the script: Name of the file in the folder
+1.pdb: mxmin40.pdb
+2.pdb: extracted.pdb
+3.pdb: filtered.pdb
+4.pdb: odified.pdb
+5.pdb: rescaled.pdb
+0.gjf: input.gjf
+output.gjf: 0_cont-output.gjf
+6.pdb: 0_updated.pdb
+7.pdb: unscaled.pdb
+8.pdb: unchanged.pdb
+9.pdb: restored.pdb
+10.pdb: mxmin40_updated.pdb

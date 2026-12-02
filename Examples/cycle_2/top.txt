@@ -1,0 +1,8 @@
+%mem=50GB
+%nprocshared=56
+%chk=relaxed.chk
+# opt b3lyp/6-31g(d,p)
+
+From MM_1
+
+-1 1

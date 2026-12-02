@@ -1,0 +1,8 @@
+%mem=50GB
+%nprocshared=56
+%chk=qm.chk
+# opt b3lyp/6-31g(d,p)
+
+From MM1
+
+-1 1
