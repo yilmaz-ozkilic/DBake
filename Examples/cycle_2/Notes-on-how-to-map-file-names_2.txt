@@ -13,4 +13,4 @@ output.gjf: relaxed-freq.gjf
 8.pdb: unchanged.pdb
 9.pdb: restored.pdb
 10.pdb: relaxed2_updated.pdb
-In the examples the following flags are used for II.py: -0 1 -1 592 -2 420 -3 465
+In the examples, the following flags are used for II.py: -0 1 -1 592 -2 420 -3 465
