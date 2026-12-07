@@ -8,7 +8,7 @@ Name of the file in the script: Name of the file in the folder
 3.pdb: filtered.pdb
 4.pdb: odified.pdb
 5.pdb: rescaled.pdb
-0.gjf: input.gjf
+input.gjf: 0.gjf
 output.gjf: 0_cont-output.gjf
 6.pdb: 0_updated.pdb
 7.pdb: unscaled.pdb
