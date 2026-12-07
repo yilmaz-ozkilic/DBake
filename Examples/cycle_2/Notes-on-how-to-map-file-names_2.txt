@@ -6,7 +6,7 @@ Name of the file in the script: Name of the file in the folder
 3.pdb: filtered.pdb
 4.pdb: modified.pdb
 5.pdb: rescaled.pdb
-0.gjf: relaxed.gjf
+input.gjf: relaxed.gjf
 output.gjf: relaxed-freq.gjf
 6.pdb: relaxed_updated.pdb
 7.pdb: unscaled.pdb
