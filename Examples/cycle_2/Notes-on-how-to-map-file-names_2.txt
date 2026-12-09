@@ -1,4 +1,4 @@
-For the PDB files in the cylce_2 folder, use the following renaming scheme:
+For the files in the cylce_2 folder, use the following renaming scheme:
 
 Name of the file in the script: Name of the file in the folder
 1.pdb: relaxed2.pdb
