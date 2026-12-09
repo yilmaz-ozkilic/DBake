@@ -6,10 +6,12 @@ Name of the file in the script: Name of the file in the folder
 1.pdb: mxmin40.pdb
 2.pdb: extracted.pdb
 3.pdb: filtered.pdb
-4.pdb: odified.pdb
+4.pdb: modified.pdb
 5.pdb: rescaled.pdb
 input.gjf: 0.gjf
 output.gjf: 0_cont-output.gjf
+old.txt: 0.txt
+new.txt: 0_output.txt
 new.txt.DBed: 0_output.txt.DBed
 6.pdb: 0_updated.pdb
 7.pdb: unscaled.pdb
