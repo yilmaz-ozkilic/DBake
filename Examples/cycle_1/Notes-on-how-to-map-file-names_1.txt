@@ -1,6 +1,6 @@
 gfp_ed2.pdb: The intial PDB file that was first optimized using Amber. It is located in the main Examples folder.
 
-For the PDB files in the cylce_1 folder, use the following renaming scheme:
+For the files in the cylce_1 folder, use the following renaming scheme:
 
 Name of the file in the script: Name of the file in the folder
 1.pdb: mxmin40.pdb
