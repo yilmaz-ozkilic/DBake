@@ -10,6 +10,7 @@ Name of the file in the script: Name of the file in the folder
 5.pdb: rescaled.pdb
 input.gjf: 0.gjf
 output.gjf: 0_cont-output.gjf
+new.txt.DBed: 0_output.txt.DBed
 6.pdb: 0_updated.pdb
 7.pdb: unscaled.pdb
 8.pdb: unchanged.pdb
