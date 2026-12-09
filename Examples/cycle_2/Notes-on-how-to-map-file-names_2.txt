@@ -8,6 +8,8 @@ Name of the file in the script: Name of the file in the folder
 5.pdb: rescaled.pdb
 input.gjf: relaxed.gjf
 output.gjf: relaxed-freq.cont.gjf
+old.txt: old.txt
+new.txt: new.txt
 new.txt.DBed: new.txt.DBed
 6.pdb: relaxed_updated.pdb
 7.pdb: unscaled.pdb
