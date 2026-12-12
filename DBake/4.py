@@ -20,8 +20,6 @@ ref-distance:
     CA-1.089  → set distance to 1.089 Å
     N-1.000   → set distance to 1.000 Å
     def       → use default: CA-1.089
-
-Tested with sample5.txt
 """
 
 import argparse
