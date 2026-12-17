@@ -177,5 +177,4 @@ Parses geometries from `input.gjf` and `output.gjf`, processes coordinate update
 
 * **Do Not Delete Intermediate `.pdb` Files Between Stages:** `db.sh` relies directly on `1.pdb` through `5.pdb` generated during `rc.sh` to map coordinates back out layer by layer.
 * **Customizing `II.py` Flags:** In `db.sh`, the arguments `-0 <val> -1 <val> -2 <val> -3 <val>` are the atom numbers as in the `input.gjf`. Update these values whenever you change molecular systems. In the examples the following flags are used: -0 1 -1 592 -2 420 -3 465.
-* **Error Checking:** Because the master Bash scripts run commands sequentially without `set -e` by default, verify that each intermediate file (`2.pdb`–`5.pdb`, `new.txt.DBed`, `6.pdb`–`10.pdb`) is non-empty if `input.gjf` or `10.pdb` looks unexpected.
 * **Keep `Examples/` and `Dbake/` Clean:** Run production calculations inside a dedicated working directory (such as `work/`) so `Examples/` and `Dbake/` remain unmodified.
